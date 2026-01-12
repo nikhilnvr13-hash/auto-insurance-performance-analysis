@@ -22,10 +22,10 @@ The objective is to evaluate profitability, identify risk trends, and provide da
 ## Dashboard Preview
 
 ### Loss Ratio Trend
-![Loss Ratio Trend](Screenshots/loss_ratio_trend.png)
+![Loss Ratio Trend](loss_ratio_trend.png)
 
 ### Full Dashboard
-![Dashboard](Screenshots/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Business Recommendation
 - Continue the product with pricing adjustments
@@ -34,4 +34,5 @@ The objective is to evaluate profitability, identify risk trends, and provide da
 
 ## Files
 - [Auto Insurance Excel Analysis](Excel/Auto_Insurance_Analysis.xlsx) – Full analysis and dashboard
-- Screenshots/ – Dashboard and trend visuals
+- dashboard.png, loss_ratio_trend.png – Dashboard and trend visuals
+
